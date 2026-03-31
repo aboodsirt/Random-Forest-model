@@ -8,21 +8,24 @@ The goal of this project is to build a regression model that estimates the price
 
 ## Dataset
 
-The dataset contains **8,035** car listings with features like:
+The dataset was obtained from Kaggle:
+
+- Source: Used Cars Dataset (Saudi Arabia)
+
+It contains **8,035** car listings with features such as:
 
 - Make
 - Type
 - Year
-- Origin
-- Color
-- Options
+- Mileage
 - Engine Size
 - Fuel Type
 - Gear Type
-- Mileage
-- Region
+- Color
 - Price
-- Negotiable
+- And more
+
+> Note: The dataset was cleaned and preprocessed before training the model.
 
 ## Data Cleaning & Preprocessing
 
