@@ -46,4 +46,4 @@ Before training the model, I performed the following steps:
 I trained a **Random Forest Regressor**:
 
 ```python
-RandomForestRegressor(n_estimators=2000, random_state=67)
+RandomForestRegressor(n_estimators=1000, random_state=67)
